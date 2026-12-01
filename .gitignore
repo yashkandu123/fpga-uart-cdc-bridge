@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+*.cf
+fpga/de0_nano/db/
+fpga/de0_nano/incremental_db/
+fpga/de0_nano/output_files/
+*.qws
